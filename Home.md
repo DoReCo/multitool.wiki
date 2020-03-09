@@ -14,5 +14,5 @@ The main class to know about is:
 # 2. How to use
 Beyond the documentation, we will seek to provide 'tutorials' and examples on how to exploit the package.
 * [Importing, exporting](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting)
-* Manipulating transcriptions
+* [Manipulating transcriptions](https://github.com/DoReCo/multitool/wiki/Manipulating-transcriptions)
 * Editing the package
