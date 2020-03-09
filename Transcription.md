@@ -1,4 +1,4 @@
-The whole [multitool](github.com/DoReCo/multitool/wiki/Multitool) package has been built around a 'Transcription' class. This class is a container for all information contained in transcription files. 
+The whole [multitool](https://github.com/DoReCo/multitool/wiki) package has been built around a 'Transcription' class. This class is a container for all information contained in transcription files. 
 
 The transcription class is in the 'Transcription.py' file, itself in the 'conversion_data.conversion' folder. 
 
