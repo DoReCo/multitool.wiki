@@ -13,6 +13,6 @@ The main class to know about is:
 * [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription)
 # 2. How to use
 Beyond the documentation, we will seek to provide 'tutorials' and examples on how to exploit the package.
-* Importing, exporting
+* [Importing, exporting](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting)
 * Manipulating transcriptions
 * Editing the package
