@@ -2,13 +2,10 @@ Once a [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) o
 
 We will do so in three parts: (1) through its 'tiers', (2) through its 'segments' and (3) through its 'metadata'. For that, however, we must make sure that users understand what those terms refer to (0).
 
-[0. Structure](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#0-structure)
-
-[1. Tiers](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#1-tiers)
-
-[2. Segments](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#2-segments)
-
-[3. Metadata](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#3-metadata)
+* [0. Structure](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#0-structure)
+* [1. Tiers](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#1-tiers)
+* [2. Segments](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#2-segments)
+* [3. Metadata](https://github.com/DoReCo/multitool/wiki/Exploring-the-transcription#3-metadata)
 
 # 0. Structure
 
