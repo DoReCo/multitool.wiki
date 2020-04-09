@@ -1,1 +1,0 @@
-->[Return to top.](https://github.com/DoReCo/multitool/wiki/Segment)<-
