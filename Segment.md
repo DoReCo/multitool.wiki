@@ -1,4 +1,4 @@
-The [multitool](https://github.com/DoReCo/multitool/wiki) is designed for oral corpus linguistics. It defines transcriptions as text aligned to audio/video, meaning time-aligned. The `Segment` is its simplest expression: a string (chain of characters for text) and two floats (decimal numbers for start and end points). 
+The [multitool](https://github.com/DoReCo/multitool/wiki) is designed for oral corpus linguistics. It defines transcriptions as text aligned to audio/video, meaning time-aligned. The Segment is its simplest expression: a string (chain of characters for text) and two floats (decimal numbers for start and end points). 
 
 The `Segment` class is in the 'Transcription.py' file, itself in the 'conversion_data.conversion' folder.
 
@@ -12,8 +12,9 @@ The class has no len() method. The class is non-iterable. A custom copy() method
 * [1.5. metadata](#pmeta)
 
 [2. Methods](#methods)
+* gettree()
 
-
+[3. Remarks](#remarks)
 
 # 1. Properties <a name="properties"></a>
 
@@ -92,3 +93,17 @@ As for metadata, it is user-defined and as such unpredictable. In our case, we n
 
 # 2. Methods <a name="methods"></a>
 
+The Segment class only has a few methods:
+* \_\_init\_\_() : initializes an empty Segment object
+* copy() : returns a separate copy of the object
+* setseg() : (deprecated) sets the segment's properties
+* uptime() : sets the segment's start/end times
+* getindexes() : retrieves the segment and tier's indexes
+* gettree() : gets all parent and children segments for that segment
+
+# 3. Remarks <a name="remarks"></a>
+
+A few remarks about the `Segment` class.
+* This class makes no sense by itself. It is only understandable as part of a Tier object, itself part of a Transcription object.
+* The 'tier' property is for that purpose, allowing access to the segment's tier if need be.
+* The id/ref system is burdensome and might need rework (pointing directly to the relevant segment (or None) rather than a string id, which forces a long search.
