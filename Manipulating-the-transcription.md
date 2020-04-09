@@ -92,7 +92,7 @@ When inserting a tier manually, 'pindex' and 'children' properties of other tier
 
 # 2. Segments
 
-Segments are accessed at the tier level, either directly or through iteration:
+[Segments](https://github.com/DoReCo/multitool/wiki/Segment) are accessed at the tier level, either directly or through iteration:
 ```
 seg = tier.segments[0]             # return the first segment (error here, empty list)
 for seg in tier:                   # iterates over the 'segments' list
