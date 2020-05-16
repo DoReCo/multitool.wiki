@@ -96,3 +96,93 @@ A dedicated method to delete a (set of) segment(s) could be devised, relying on 
 
 ## 1.4. Type <a name="ptype"></a>
 
+Many formats offer more than a tier's name to sort them. While that additional information would fall under '[tier metadata](#pmeta)', due to early versions a dedicated property is set for storing it. The 'type' property is an arbitrary string like 'word', 'eng', etc. It has no technical meaning: it is, really, metadata.
+```
+tier_0.type = "word"
+```
+As a side note, what constitutes the 'type' can vary depending on the format. 
+
+Another property, 'truetype', is its polar opposite: it is not metadata, it has technical consequences and will be edited dynamically. The 'truetype' tells, during export, how the tier segments should be aligned: either as 'time-alignement', using time codes, or as 'symbolic-subdivision', using ids. By default, time-alignment will be used. If the wrong 'truetype' is used, the exported file can be broken, or the export itself can fail.
+```
+tier_0.truetype = "time"    # will be time-aligned
+tier_0.truetype = "ref"     # will be subdivided
+tier_0.truetype = "else"    # meaningless, default time-alignment applies
+```
+Usually, 'truetype' is decided automatically upon import. If a user wants to change how a tier is stored, that user would have to change the 'truetype' and, of course, ensure that the tier segments have the needed information. Transforming a "ref" tier into a "time" tier requires giving that tier's segments valid time codes.
+```
+tier_2 = trans.tiers[1]    # pointer to our second tier in 'trans'
+tier_2.truetype = "time"   # we want that tier to be time-aligned
+trans.setchildtime()       # a function to give tiers time codes through parenting
+```
+With the above code, assuming tier_2 was of truetype "ref" and thus had a parent, the 'setchildtime()' method will have given it time codes. It will still have its parent, but upon export it will technically be aligned according to time codes, not ids. 
+
+Now the important part: within the Tier class, 'truetype' determines how the tier should be handled. But that property is not exported and, generally, in the exported format 'type' will determine how the tier should be handled.
+
+If the tier has no 'type', for formats where 'truetype' matters an automatic 'type' will be defined. But if a 'type' already exists, preserving data prevents the export from overwriting it. This means it is up to the user, on top of changing 'truetype' and ensuring the information is there, to edit 'type' accordingly. Otherwise, the resulting file can break or the export itself can fail.
+
+## 1.5. Parenting <a name="parent"></a>
+
+What the [multitool](https://github.com/DoReCo/multitool/wiki) calls parenting can also be called 'dependency' or 'structure', etc. It is a tier (or segment) hierarchy where one tier is subordinated to another and so on. This is represented by 'parent' and 'children' properties, hence the name 'parenting' here.
+
+For the Tier, the parenting system relies on three properties: 'parent', 'pindex' and 'children'. 
+
+The first two, 'parent' and 'pindex', indicate the parent tier: the tier that it is subordinated to, dependent upon. While 'parent' indicates that tier's name, 'pindex' is more technical and indicates its index in the transcription's tier list. Assuming no two tiers have the same name, one property lets us automatically retrieve the other, and most of the time users will fill 'parent'. 
+```
+tier_2.parent = tier_0.name    # assigning parent by name
+trans.tiers[0].pindex = 1      # assigning parent by index
+```
+Why two properties? Simply put, 'parent' is how that information is usually stored in file formats. 'pindex' is how the 'multitool' handles it for internal operations.
+
+The 'children' property is a list of tier indexes corresponding to all the child tiers, meaning tiers that depend upon / are subordinated to ours. Since child tiers are usually not stored in file formats, only indexes are used here. Note that this list only contains tiers directly assigned to ours: their own children don't appear here.
+```
+tier_0.children = [1]         # manual assignment
+tier_2.addchild(0)            # automatic assignment
+```
+Given our decisions for parent tiers, tier_0 has tier_2 (index 1 in 'trans.tiers') as a child; and tier_2 has the first tier (index 0) as child. The dedicated 'addchild()' method ensures child indexes remain sorted from lowest to highest. 
+
+As a side note, the 'level' property serves to store the 'depth' of parenting. Basically at what layer in the hierarchy the tier is. It is however nearly never used anymore.
+
+Those properties will only give direct parent and children for a given tier. No dedicated method exists to get all parent tiers above ours; but 'getallchildren()' does exist to get all children, recursively. 
+
+## 1.6. Metadata <a name="pmeta"></a>
+
+Metadata is rare, but not uncommon, at the Tier level. As a reminder, 'metadata' here means any information around the transcription, that is, any information outside the text and its alignment: type, date, author, etc.
+
+This metadata is stored in a dictionary:
+```
+tier_0.metadata['type'] = tier_0.type                      # adds metadata
+tier_0.metadata['speaker'] = tier_0.name.split("_",1)[0]   # idem
+tier_0.metadata['lastChecked'] = "Never"                   # idem
+```
+That dictionary is arbitrary. It can be redundant with already existing information, like 'name' and 'type'. Normally, automatic operations should fully ignore it -- but in practice, at least one key is 'reserved': 'speaker' will store the speaker the tier is assigned to. 
+
+Metadata is user-defined and as such unpredictable. Our 'lastChecked' metadata could be anything, date, name, code... We take care to store it as a string: this way while other users have no idea of what type of metadata we stored, they can at least expect only strings as values (which is how it is read from files anyway).
+
+# 2. Methods <a name="methods"></a>
+
+The Tier class is starting to have more methods:
+* \_\_init\_\_() : initializes an empty Tier object
+* copy() : returns a separate copy of the object
+* uptime() : sets the segment's start/end times
+* checktime() : same using segments
+* addsegment() : inserts a new Segment to the tier
+* addchild() : inserts a new child index to the tier
+* [getsegtree()](https://github.com/DoReCo/multitool/wiki/gettree()#tier) : gets all parent and children segments for (a) given segment(s)
+* getallchildren() : gets all children tier indexes
+* checksegment() : adds False unit segments between True ones if need be
+
+It also has methods dedicated to checking the tier's structure:
+* checkparenting() : ensures the parent relation is fully valid
+* checkids() : checks if all segments have reference ids
+* checktimestamps() : checks if there are negative or overlapping segments
+
+And finally, more technical methods:
+* reclaim() : ensures all segments point to that tier with their 'tier' property
+* content() : accesses the segment contents directly
+
+# 3. Remarks <a name="remarks"></a>
+
+A few remarks about the `Tier` class.
+* This class makes no sense by itself. It is only understandable as part of a Transcription object.
+* The 'trans' property is for that purpose, allowing access to the tier's transcription if need be.
+* The parent/children system is burdensome and might need rework (pointing directly to the relevant tier (or None) rather than indexes, who can easily break and require costly checks.
