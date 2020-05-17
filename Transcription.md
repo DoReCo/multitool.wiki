@@ -93,7 +93,7 @@ Ensuring lossless conversion is near impossible when it comes to metadata. Forma
 The transcription class provides methods to manipulate itself, usually to add, check, remove or reorganize the information it contains. Given how many there are, we'll regroup them.
 
 Initialization:
-* __init__() : initializes an empty transcription object
+* \_\_init\_\_() : initializes an empty transcription object
 
 Tier addition/deletion:
 * addtier()
