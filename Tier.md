@@ -163,8 +163,7 @@ Metadata is user-defined and as such unpredictable. Our 'lastChecked' metadata c
 The Tier class is starting to have more methods:
 * \_\_init\_\_() : initializes an empty Tier object
 * copy() : returns a separate copy of the object
-* uptime() : sets the segment's start/end times
-* checktime() : same using segments
+* checktime() : set the tier's start/end times using segments
 * addsegment() : inserts a new Segment to the tier
 * addchild() : inserts a new child index to the tier
 * [getsegtree()](https://github.com/DoReCo/multitool/wiki/gettree()#tier) : gets all parent and children segments for (a) given segment(s)
