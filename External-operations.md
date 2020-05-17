@@ -8,7 +8,7 @@ The Transcription class provides a series of methods (class functions) to operat
 * 'setchildtime()'
 * 'setstructure()'
 
-We will use them as examples. 'setchildtime()' is used to generate time boundaries to tiers that have none. 'setstructure()' ensures that the data structure is complete and consistent: for example that there is no ID conflict. 
+We will use them as examples. 'setchildtime()' is used to generate time boundaries to [tier](https://github.com/DoReCo/multitool/wiki/Tier)s that have none. 'setstructure()' ensures that the data structure is complete and consistent: for example that there is no ID conflict. 
 
 Internal operations are mostly meant to be called automatically by other scripts. 'setstructure()' is constantly called by export scripts; likewise, file formats that require time boundaries for all segments will automatically call 'setchildtime()'. Those alter the Transcription object.
 
