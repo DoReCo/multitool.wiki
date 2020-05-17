@@ -1,4 +1,4 @@
-We will assume here that the user knows how to [import/export](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting) files, and thus how to obtain a [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) object. By 'manipulation' we mean, for the purpose of the 'multitool', any operation other than conversion relying on that object.
+We will assume here that the user knows how to [import/export](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting) files, and thus how to obtain a [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) object. By 'manipulation' we mean, for the purpose of the '[multitool](https://github.com/DoReCo/multitool/wiki)', any operation other than conversion relying on that object.
 
 Note that a sub-type of manipulations is operations within a given transcription. Those are handled by methods in the Transcription class, which we will briefly address (1). However, by 'manipulation' we mean scripts for more external purposes, like anonymization, merges, analysis, etc.
 
