@@ -52,7 +52,7 @@ Assuming each of those corresponds to a Tier, that means we have a Transcription
 ```
 from conversion_data.conversion import Transcription
 
-trans = Trans()                                              # creates a new transcription
+trans = Transcription()                                      # creates a new transcription
 l_names = [("sentences",""),("words","sentences"),           # our tier names (and their related tier)
            ("w_gloss","words"),("morphemes","words"),
            ("m_gloss1","morphemes"),("m_gloss2","morphemes")]
