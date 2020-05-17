@@ -151,6 +151,6 @@ Note that, at the Transcription level, if no argument is given then all tiers ar
 
 # 3. Remarks <a name="remarks"></a>
 
-The 'gettree()' method is specifically for the segment structure. For the tier structure, 'getparents()' (in the Transcription class) and 'getallchildren()' (in the Tier class) are the methods used. No 'gettree()' equivalent exists for tier structure. 
+The 'gettree()' method is specifically for the segment structure. For the tier structure, 'getparents()' (in the Transcription class) and '[getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren())' (in the [Tier](https://github.com/DoReCo/multitool/wiki/Tier) class) are the methods used. No 'gettree()' equivalent exists for tier structure. 
 
 The tuples returned can be daunting, notably due to relying on integers. Each tuple corresponds to a tier, with the first two variables related to the tier; and the last two variables related to the segments. 
