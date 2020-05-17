@@ -179,6 +179,8 @@ And finally, more technical methods:
 * reclaim() : ensures all segments point to that tier with their 'tier' property
 * content() : accesses the segment contents directly
 
+As a reminder, calling 'len()' or iterating over the tier is equivalent to calling 'len()' or iterating over its 'segments' property.
+
 # 3. Remarks <a name="remarks"></a>
 
 A few remarks about the `Tier` class.
