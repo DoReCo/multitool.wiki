@@ -33,7 +33,7 @@ The class's properties are:
 
 To illustrate, we can store the sentence 'this is a sentence' as a Segment:
 ```
-from conversion_data.conversion import Segment
+from conversion_data.conversion.Transcription import Segment
 
 seg = Segment()                       # creates an empty Segment object
 seg.content = "this is a sentence"    # sets the segment's text
