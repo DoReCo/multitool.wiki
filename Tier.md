@@ -14,6 +14,7 @@ Calling len() or iterating over that class will return the length or iterate ove
 
 [2. Methods](#methods)
 * [getsegtree()](https://github.com/DoReCo/multitool/wiki/gettree()#tier)
+* [getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren())
 
 [3. Remarks](#remarks)
 
@@ -142,7 +143,7 @@ Given our decisions for parent tiers, tier_0 has tier_2 (index 1 in 'trans.tiers
 
 As a side note, the 'level' property serves to store the 'depth' of parenting. Basically at what layer in the hierarchy the tier is. It is however nearly never used anymore.
 
-Those properties will only give direct parent and children for a given tier. No dedicated method exists to get all parent tiers above ours; but 'getallchildren()' does exist to get all children, recursively. 
+Those properties will only give direct parent and children for a given tier. No dedicated method exists to get all parent tiers above ours; but '[getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren())' does exist to get all children, recursively. 
 
 ## 1.6. Metadata <a name="pmeta"></a>
 
@@ -167,7 +168,7 @@ The Tier class is starting to have more methods:
 * addsegment() : inserts a new Segment to the tier
 * addchild() : inserts a new child index to the tier
 * [getsegtree()](https://github.com/DoReCo/multitool/wiki/gettree()#tier) : gets all parent and children segments for (a) given segment(s)
-* getallchildren() : gets all children tier indexes
+* [getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren()) : gets all children tier indexes
 * checksegment() : adds False unit segments between True ones if need be
 
 It also has methods dedicated to checking the tier's structure:
