@@ -7,7 +7,7 @@ Calling len() or iterating over that class will return the length or iterate ove
 
 [1. Properties](#properties)
 * [1.1. name](#pname)
-* [1.2. format] (#pformat)
+* [1.2. format](#pformat)
 * [1.3. time](#ptime)
 * [1.4. tiers](#ptier)
 * [1.5. timetable](#ptable)
