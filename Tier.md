@@ -39,7 +39,7 @@ Additional properties ('level' and 'thash') are basically deprecated and can be 
 
 So let's say we want to create a new Tier. It can be created completely empty:
 ```
-from conversion_data.conversion import Transcription, Tier
+from conversion_data.conversion.Transcription import Transcription, Tier
 
 trans = Transcription()      # we need a Transcription instance for this example
 tier_0 = Tier()              # creates an independent tier 'tier'
