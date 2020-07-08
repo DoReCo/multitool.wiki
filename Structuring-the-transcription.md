@@ -3,8 +3,11 @@ A [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) contai
 This ca be called a 'structure', 'hierarchy' or 'dependencies'. The [multitool](https://github.com/DoReCo/multitool/wiki) calls it 'parenting'. 
 
 [1. Principle](#princ) <a name="up"></a>
+
 [2. ids](#ids)
+
 [3. parents](#par)
+
 [4. pointers](#point)
 
 # 1. Principle <a name="princ"></a>
