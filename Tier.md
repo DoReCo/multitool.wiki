@@ -13,6 +13,7 @@ Calling len() or iterating over that class will return the length or iterate ove
 * [1.6. metadata](#pmeta)
 
 [2. Methods](#methods)
+* [setparent()](https://github.com/DoReCo/multitool/wiki/setparent())
 * [getsegtree()](https://github.com/DoReCo/multitool/wiki/gettree()#tier)
 * [getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren())
 
@@ -166,6 +167,7 @@ The Tier class is starting to have more methods:
 * copy() : returns a separate copy of the object
 * checktime() : set the tier's start/end times using segments
 * addsegment() : inserts a new Segment to the tier
+* [setparent()](https://github.com/DoReCo/multitool/wiki/setparent())
 * addchild() : inserts a new child index to the tier
 * [getsegtree()](https://github.com/DoReCo/multitool/wiki/gettree()#tier) : gets all parent and children segments for (a) given segment(s)
 * [getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren()) : gets all children tier indexes
