@@ -6,6 +6,7 @@ This can be called a 'structure', 'hierarchy' or 'dependencies'. The [multitool]
 2. [Ids](#ids)
 3. [Parents](#par)
 4. [Pointers](#point)
+5. [Remarks](#rem)
 
 # 1. Principle <a name="princ"></a>
 
@@ -154,3 +155,12 @@ for seg in tier_2:             # setting 'ref' according to the obtained pointer
     seg.ref = seg.ppoint.id    
 ```
 Note that in the above illustration, a subsequent operation sets 'ref' properties for all segments: this should only be done if users are absolutely certain that the pointers are right. Pointers should be set according to 'ref', never the opposite. In this case however we assume time codes were right and therefore resorted to this to keep the system coherent.
+
+5. Remarks <a name="rem"></a>
+Problems remain to ensure the safe manipulation of a transcription's structure. Users should be aware that:
+* When copying a tier, the copy will retain 'parent', 'pindex' and 'children' properties intact, but 'ppoint' and 'cpoints' will be cleaned. 
+* When removing a tier, the pointers will keep pointing to it (and its segments). The 'removetier()' method at the transcription level has yet to be revised to deal with that.
+* Likewise, the 'addtier()' method at the transcription level has yet to be revised and will break 'pindex' and 'children' properties. 
+In short, the 'ref' property for the segment and the 'parent' property for the tier are the most reliable trackers of parent-child relations. Indexes can break and pointers can lead to objects that should not exist anymore, or to objects they shouldn't be a child/parent of anymore. 
+
+But as long as the user is careful, pointers will provide the most practical way to access data within the transcription's structure.
