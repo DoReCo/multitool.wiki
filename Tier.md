@@ -174,6 +174,8 @@ The Tier class is starting to have more methods:
 * [getsegtree()](https://github.com/DoReCo/multitool/wiki/gettree()#tier) : gets all parent and children segments for (a) given segment(s)
 * [getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren()) : gets all children tier indexes
 * checksegment() : adds False unit segments between True ones if need be
+* setids() : sets segment parents according to ids
+* settimestamps() : sets segment parents according to time codes
 
 It also has methods dedicated to checking the tier's structure:
 * checkparenting() : ensures the parent relation is fully valid
