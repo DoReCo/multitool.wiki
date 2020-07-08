@@ -1,4 +1,4 @@
-Once a [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) object has been created (either empty or through [import](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting)), it can be manipulated internally through its properties and methods. We will focus here on how to access and alter its structure.
+<a name="up"></a>Once a [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) object has been created (either empty or through [import](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting)), it can be manipulated internally through its properties and methods. We will focus here on how to access and alter its structure.
 
 We will do so in three parts: (1) through its 'tiers', (2) through its 'segments' and (3) through its 'metadata'. For that, however, we must make sure that users understand what those terms refer to (0).
 
