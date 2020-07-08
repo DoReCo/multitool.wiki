@@ -1,4 +1,4 @@
-A tier is a set of [Segments](https://github.com/DoReCo/multitool/wiki/Segment): it is basically one set of time-aligned data in a [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription). That set can be of any type: transcription, translation, annotation, speaker, comment, etc. 
+<a name="up"></a>A tier is a set of [Segments](https://github.com/DoReCo/multitool/wiki/Segment): it is basically one set of time-aligned data in a [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription). That set can be of any type: transcription, translation, annotation, speaker, comment, etc. 
 
 The `Tier` class is in the 'Transcription.py' file, itself in the 'conversion_data.conversion' folder.
 
