@@ -30,7 +30,9 @@ The class's properties are:
 * 'truetype' : (string, default empty) how the tier is actually aligned (time code or reference)
 * 'parent' : (string, default empty) the parent tier's name
 * 'pindex' : (int, default '-1') the parent tier's index
+* 'ppoint' : (pointer, default None) the parent tier
 * 'children' : (list, default empty) a list of tier indexes
+* 'cpoints' : (list, default empty) a list of tiers
 * 'trans' : (Tier, default None) the tier's `Transcription` object
 * 'metadata' : (dict, default empty) a dictionary of metadata
 
