@@ -1,8 +1,8 @@
-A [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) contains a list of [tiers](https://github.com/DoReCo/multitool/wiki/Tier), each of which containing a list of [segments](https://github.com/DoReCo/multitool/wiki/Segment). By default, those are independent from each other but users may want to set a hierarchy among them.
+<a name="up"></a>A [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) contains a list of [tiers](https://github.com/DoReCo/multitool/wiki/Tier), each of which containing a list of [segments](https://github.com/DoReCo/multitool/wiki/Segment). By default, those are independent from each other but users may want to set a hierarchy among them.
 
 This can be called a 'structure', 'hierarchy' or 'dependencies'. The [multitool](https://github.com/DoReCo/multitool/wiki) calls it 'parenting'. 
 
-1. [Principle](#princ) <a name="up"></a>
+1. [Principle](#princ)
 2. [Ids](#ids)
 3. [Parents](#par)
 4. [Pointers](#point)
@@ -154,5 +154,3 @@ for seg in tier_2:             # setting 'ref' according to the obtained pointer
     seg.ref = seg.ppoint.id    
 ```
 Note that in the above illustration, a subsequent operation sets 'ref' properties for all segments: this should only be done if users are absolutely certain that the pointers are right. Pointers should be set according to 'ref', never the opposite. In this case however we assume time codes were right and therefore resorted to this to keep the system coherent.
-
-[Return to the menu](#up)
