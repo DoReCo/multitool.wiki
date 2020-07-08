@@ -14,7 +14,12 @@ By 'parent' and 'children' we mean a structure relying on the [ids](https://gith
 * [returns](#tret)
 * [example(s)](#texs)
 
-[3. Remarks](#remarks)
+[3. getfulltree()](#full)
+* [arguments](#fargs)
+* [returns](#fret)
+* [example(s)](#fexs)
+
+[4. Remarks](#remarks)
 
 # 1. gettree() <a name="seg"></a>
 
@@ -149,7 +154,44 @@ l_segs = l_master[0]                        # identical to 'l_segs = seg.gettree
 ```
 Note that, at the Transcription level, if no argument is given then all tiers are processed, and returned, in tier order (their order in the 'tiers' list), not according to the tier structure (parent-to-children).
 
-# 3. Remarks <a name="remarks"></a>
+# 3. getfulltree() <a name="full"></a>
+
+## Arguments <a name="fargs"></a>
+* t_ind : (integer, default -1) the tier index
+* l_ind : (list<integer>, default empty) a list of segment indexes
+* dict  : (boolean, default False) a **kwarg, whether to return a dictionary or not
+
+No argument needed: tier and segment indexes are automatically retrieved if not provided.
+
+## Returns <a name="fret"></a>
+Either (dict==False):
+* l_master : (list<tuple>>, default empty) the list of parent and children segments
+Or (dict==True):
+* l_master : (dict<integer:list<integer>>, default empty) the dictionary of parent and children segments
+
+If a dictionary is returned, the keys are tier indexes and the values are list of segment integers. The segment itself is still contained in it and so its tier index will be among the keys.
+
+## Example(s) <a name="fexs"></a>
+
+While 'gettree()' and 'getsegtree()' seek to return parent and children segments, they don't return all segments in that hierarchy. 'getfulltree()' will also seek segments that are children of parent segments. To illustrate:
+```
+- Tier_0     seg1 seg2
+  - Tier_1   seg3 seg4 seg5
+  - Tier_2   seg6 seg7 seg8
+    - Tier_3 seg9 seg10 seg11 seg12 seg13
+```
+Let's assume four tiers 0-3, and that we want to check all segments for 'seg10' in tier_3. With 'gettree()', we'll obtain, say, 'seg1-seg6-seg10'. That is, 'seg1' and 'seg6' are parent segments of 'seg10'. With 'getfulltree()' however, we'll obtain, say, 'seg1-seg3-seg4-seg6-seg10'. What happened? Well, 'seg3' and 'seg4' are children of 'seg1'. They are indirectly related to our own segment 'seg10'. 
+
+For our segment's children, 'gettree()' and 'getfulltree()' are equivalent, but as for its parent segments, 'getfulltree()' can return more segments by exploring the complete hierarchy. 
+```
+d_master = seg10.getfulltree(3,2,True)    # get the dictionary
+l_segs = d_master.get(1)                  # get segment indexes from tier_1
+for ind in l_segs:                        # get each segment
+    seg = seg10.tier.trans.tiers[1].segments[ind]
+```
+In general, exports should only require 'gettree()' while for analysis purposes 'getfulltree()' can be more interesting. 
+
+# 4. Remarks <a name="remarks"></a>
 
 The 'gettree()' method is specifically for the segment structure. For the tier structure, 'getparents()' (in the Transcription class) and '[getallchildren()](https://github.com/DoReCo/multitool/wiki/getallchildren())' (in the [Tier](https://github.com/DoReCo/multitool/wiki/Tier) class) are the methods used. No 'gettree()' equivalent exists for tier structure. 
 
