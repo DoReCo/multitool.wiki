@@ -1,4 +1,4 @@
-The [multitool](https://github.com/DoReCo/multitool/wiki) is designed for oral corpus linguistics. It defines transcriptions as text aligned to audio/video, meaning time-aligned. The Segment is its simplest expression: a string (chain of characters for text) and two floats (decimal numbers for start and end points). 
+<a name="up"></a>The [multitool](https://github.com/DoReCo/multitool/wiki) is designed for oral corpus linguistics. It defines transcriptions as text aligned to audio/video, meaning time-aligned. The Segment is its simplest expression: a string (chain of characters for text) and two floats (decimal numbers for start and end points). 
 
 The `Segment` class is in the 'Transcription.py' file, itself in the 'conversion_data.conversion' folder.
 
@@ -107,3 +107,5 @@ A few remarks about the `Segment` class.
 * This class makes no sense by itself. It is only understandable as part of a Tier object, itself part of a Transcription object.
 * The 'tier' property is for that purpose, allowing access to the segment's tier if need be.
 * The id/ref system is burdensome and might need rework (pointing directly to the relevant segment (or None) rather than a string id, which forces a long search.
+
+[Return to the menu](#up) | [Home](https://github.com/DoReCo/multitool/wiki)
