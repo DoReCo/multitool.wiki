@@ -1,4 +1,4 @@
-To call the [multitool](https://github.com/DoReCo/multitool/wiki) a _package_ is a misnomer. It was first thought and used as a software proper and therefore retains that structure, with:
+<a name="up"></a>To call the [multitool](https://github.com/DoReCo/multitool/wiki) a _package_ is a misnomer. It was first thought and used as a software proper and therefore retains that structure, with:
 * 'conversion_data'    :    A folder containing all the data
 * 'Multitool.pyw'      :    A script to provide a graphical interface
 The current (08.07.2020) lack of such a GUI is why the folder containing the data, 'conversion_data', is being used like a package would, by importing its content into scripts.
