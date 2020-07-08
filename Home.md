@@ -9,5 +9,6 @@ The documentation is a work-in-progress. It seeks to describe:
 # 2. How to use
 Beyond the documentation, we will seek to provide 'tutorials' and examples on how to exploit the package.
 * [Importing, exporting](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting)
+* [Structuring the transcription](https://github.com/DoReCo/multitool/wiki/Structuring-the-transcription)
 * [Manipulating the transcription](https://github.com/DoReCo/multitool/wiki/Manipulating-the-transcription)
 * [External operations](https://github.com/DoReCo/multitool/wiki/External-operations)
