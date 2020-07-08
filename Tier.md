@@ -188,5 +188,3 @@ A few remarks about the `Tier` class.
 * This class makes no sense by itself. It is only understandable as part of a Transcription object.
 * The 'trans' property is for that purpose, allowing access to the tier's transcription if need be.
 * The parent/children system is burdensome and might need rework (pointing directly to the relevant tier (or None) rather than indexes, who can easily break and require costly checks.
-
-[Return to the menu](#up) | [Home](https://github.com/DoReCo/multitool/wiki)
