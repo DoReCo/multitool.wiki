@@ -1,6 +1,6 @@
 A [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) contains a list of [tiers](https://github.com/DoReCo/multitool/wiki/Tier), each of which containing a list of [segments](https://github.com/DoReCo/multitool/wiki/Segment). By default, those are independent from each other but users may want to set a hierarchy among them.
 
-This ca be called a 'structure', 'hierarchy' or 'dependencies'. The [multitool](https://github.com/DoReCo/multitool/wiki) calls it 'parenting'. 
+This can be called a 'structure', 'hierarchy' or 'dependencies'. The [multitool](https://github.com/DoReCo/multitool/wiki) calls it 'parenting'. 
 
 [1. Principle](#princ) <a name="up"></a>
 
