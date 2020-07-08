@@ -5,7 +5,7 @@ The transcription class is in the 'Transcription.py' file, itself in the 'conver
 
 Calling len() or iterating over that class will return the length or iterate over its set of [Tier](https://github.com/DoReCo/multitool/wiki/Tier/_edit)s. A custom copy() method ensures full copy of the object. A custom clear() function resets the object in an empty state.
 
-[1. Properties](#properties)
+[1. Properties](#properties) <a name="up"></a>
 * [1.1. name](#pname)
 * [1.2. format](#pformat)
 * [1.3. time](#ptime)
@@ -127,3 +127,6 @@ Handling speakers:
 The transcription class has a lot of methods built depending on encountered needs. Some are meant to make manual manipulations easier while others seek to streamline exports. 
 
 In principle, an objective is lossless conversion, meaning no alteration to (meta)data. What's imported should be exported 'as is', as much as physically possible. In practice, 'checkstructure()' can alter that data to ensure that the export at least won't crash and the resulting file can at least be opened. Without it, broken data will produce broken data or break the conversion -- and make the [multitool](https://github.com/DoReCo/multitool/wiki) crash. With it, broken data will produce broken data but that broken data should be exported and readable.
+
+[Return to the menu](#up)
+[Home](https://github.com/DoReCo/multitool/wiki)
