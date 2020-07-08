@@ -1,4 +1,4 @@
-The [multitool](https://github.com/DoReCo/multitool/wiki)'s main task is to convert file formats. To do that, it follows [Pepper](https://corpus-tools.org/pepper/)'s swiss-knife approach. This means there are two steps: (1) importing and (2) exporting. As a reminder though, the scripts themselves need to be imported in Python first (0).
+<a name="up"></a>The [multitool](https://github.com/DoReCo/multitool/wiki)'s main task is to convert file formats. To do that, it follows [Pepper](https://corpus-tools.org/pepper/)'s swiss-knife approach. This means there are two steps: (1) importing and (2) exporting. As a reminder though, the scripts themselves need to be imported in Python first (0).
 
 # 0. Python imports
 
@@ -83,3 +83,6 @@ for file in os.listdir(folder_path):
         toZ.toZ(path3,trans,sym='_')
 ```
 While the GUI handles it for the user, it has severe limitations notably on additional parameters. Since those are **kwargs, du to their unpredictability, the interface can't customize them. It will also generalize the parameters it does allow to set to all files, whereas a custom loop can condition those. In this last example, 'toZ' can take a 'sym' parameter set here as the symbol "_". What this does depends on the script itself.
+
+
+[Return to the menu](#up) | [Home](https://github.com/DoReCo/multitool/wiki)
