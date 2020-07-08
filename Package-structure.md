@@ -5,7 +5,7 @@ The current (08.07.2020) lack of such a GUI is why the folder containing the dat
 
 The data folder, 'conversion_data', was also meant to be tampered with by users. This will become apparent with how it is structured. 
 
-# 1. Structure
+# 1. Structure <a name="struct"></a>
 
 The structure is as follows:
 ```
@@ -23,7 +23,7 @@ multitool
 ```
 A 'multitool' folder contains, at the top level, the GUI script 'Multitool.pyw' and the 'conversion_data' folder. The latter contains three folders 'conversion', 'interface' and 'tools'.
 
-# 1.1. Conversion
+# 1.1. Conversion <a name="conv"></a>
 
 The 'conversion' folder should always contain the script 'Transcription.py' containing the [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) class. All other scripts in the package are meant to rely on that one.
 
@@ -31,7 +31,7 @@ It should otherwise only contain scripts to [import/export](https://github.com/D
 
 Those files should themselves follow some conventions for their content that we won't address here.
 
-# 1.2. Interface
+# 1.2. Interface <a name="int"></a>
 
 The 'interface' folder is meant to contain all scripts and data required for the graphical user interface (GUI). It is currently unused. 
 
@@ -41,13 +41,13 @@ It also contains a 'Collection.py' script meant to provide an equivalent class f
 
 Depending on the GUI's requirements, more scripts may be added with their own sub-folder to be able to handle a script's parameters, though ideally that should be avoided.
 
-# 1.3. Tools
+# 1.3. Tools <a name="tools"></a>
 
 The 'tools' folder is meant to contain all scripts for [external operations](https://github.com/DoReCo/multitool/wiki/External-operations), that is, operations on one or more Transcription instances after import and before export. 
 
 Such scripts can be generic, such as 'merge', 'cut', etc for typical operations; or they can be project-specific scripts, only useful in a certain context and put there for convenience. While that folder is justified for generic operations, those are in practice rarely employed: it is safer and quite fast to simply code that on the side, and such pre-made scripts would only be useful for the GUI. The GUI, in turn, has trouble handling external operations to begin with. 
 
-# 2. User customization
+# 2. User customization <a name="custom"></a>
 
 The 'multitool' would be redundant if it was only another [Pepper](https://corpus-tools.org/pepper/userGuide.html). The Salt model is more universal and there is nothing the multitool could do that Pepper couldn't. All Pepper does, however, the multitool might not.
 
@@ -57,7 +57,7 @@ This is why conventions are made explicit concerning conversion scripts and why 
 
 That philosophy is also why the multitool should not be installed as a 'package' hidden in Python's library but put in a working directory to add/edit/remove scripts at will. 
 
-# 3. Graphical interface
+# 3. Graphical interface <a name="gui"></a>
 
 While the multitool can be used through command lines and scripts, many users aren't engineers (and, as they noted, shouldn't need to be). The demand for a graphical user interface (GUI) is constant and the multitool's goal is to provide one.
 
