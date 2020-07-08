@@ -5,10 +5,7 @@ It is a Python package in the domain of oral corpus linguistics for file convers
 # 1. Documentation
 The documentation is a work-in-progress. It seeks to describe:
 * The [package structure](https://github.com/DoReCo/multitool/wiki/Package-structure)
-* Its functions and classes
-
-The main class to know about is:
-* [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription)
+* Its functions and classes (beginning with the [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription))
 # 2. How to use
 Beyond the documentation, we will seek to provide 'tutorials' and examples on how to exploit the package.
 * [Importing, exporting](https://github.com/DoReCo/multitool/wiki/Importing,-Exporting)
