@@ -106,4 +106,3 @@ The Segment class only has a few methods:
 A few remarks about the `Segment` class.
 * This class makes no sense by itself. It is only understandable as part of a Tier object, itself part of a Transcription object.
 * The 'tier' property is for that purpose, allowing access to the segment's tier if need be.
-* The id/ref system is burdensome and might need rework (pointing directly to the relevant segment (or None) rather than a string id, which forces a long search.
