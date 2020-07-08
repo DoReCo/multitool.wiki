@@ -27,6 +27,7 @@ The class's properties are:
 * 'unit' : (boolean, default True) whether the segment should be processed
 * 'id' : (string, default empty) an id(entifier)
 * 'ref' : (string, default empty) a reference to an id(entifier)
+* 'ppoint' : (pointer, default None) a pointer to a `Segment` object
 * 'tier' : (Tier, default None) the segment's `Tier` object
 * 'notes' : (list, default empty) a list of tuples (pos, tag, attrib, text) 
 * 'metadata' : (dict, default empty) a dictionary of metadata
