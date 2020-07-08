@@ -1,4 +1,4 @@
-This method can be found in the [Segment](https://github.com/DoReCo/multitool/wiki/Segment) class, with its variation 'getsegtree()' in the [Tier](https://github.com/DoReCo/multitool/wiki/Tier) and [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) classes. We'll review both here as they do essentially the same thing.
+<a name="up"></a>This method can be found in the [Segment](https://github.com/DoReCo/multitool/wiki/Segment) class, with its variation 'getsegtree()' in the [Tier](https://github.com/DoReCo/multitool/wiki/Tier) and [Transcription](https://github.com/DoReCo/multitool/wiki/Transcription) classes. We'll review both here as they do essentially the same thing.
 
 The method's purpose is to return all parent and children segments for a given (set of) segment(s). 
 
