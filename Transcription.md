@@ -1,11 +1,11 @@
-The whole [multitool](https://github.com/DoReCo/multitool/wiki) package has been built around a 'Transcription' class. This class is a container for all information contained in transcription files. 
+<a name="up"></a>The whole [multitool](https://github.com/DoReCo/multitool/wiki) package has been built around a 'Transcription' class. This class is a container for all information contained in transcription files. 
 
 The transcription class is in the 'Transcription.py' file, itself in the 'conversion_data.conversion' folder. 
 
 
 Calling len() or iterating over that class will return the length or iterate over its set of [Tier](https://github.com/DoReCo/multitool/wiki/Tier/_edit)s. A custom copy() method ensures full copy of the object. A custom clear() function resets the object in an empty state.
 
-[1. Properties](#properties) <a name="up"></a>
+[1. Properties](#properties)
 * [1.1. name](#pname)
 * [1.2. format](#pformat)
 * [1.3. time](#ptime)
