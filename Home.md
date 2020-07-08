@@ -2,7 +2,7 @@ The multitool has been started around 2015 to anonymize and convert files for th
 
 It is a Python package in the domain of oral corpus linguistics for file conversion and other file manipulations.
 
-#1. Documentation
+# 1. Documentation
 The documentation is a work-in-progress. It seeks to describe:
 * The package structure
 * Its functions and classes
