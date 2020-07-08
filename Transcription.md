@@ -127,5 +127,3 @@ Handling speakers:
 The transcription class has a lot of methods built depending on encountered needs. Some are meant to make manual manipulations easier while others seek to streamline exports. 
 
 In principle, an objective is lossless conversion, meaning no alteration to (meta)data. What's imported should be exported 'as is', as much as physically possible. In practice, 'checkstructure()' can alter that data to ensure that the export at least won't crash and the resulting file can at least be opened. Without it, broken data will produce broken data or break the conversion -- and make the [multitool](https://github.com/DoReCo/multitool/wiki) crash. With it, broken data will produce broken data but that broken data should be exported and readable.
-
-[Return to the menu](#up) | [Home](https://github.com/DoReCo/multitool/wiki)
