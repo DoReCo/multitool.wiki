@@ -141,7 +141,7 @@ tier_0.cpoints.remove(tier_2)  # requires child pointer removal
 tier_1.addchild(2)             # requires child addition
 tier_1.cpoints.append(tier_2)  # requires child pointer addition
 ```
-This is why manual edition of parenting relationships, when involving pointers, should be left to the dedicated [setparent()]() method for both segments and tiers.
+This is why manual edition of parenting relationships, when involving pointers, should be left to the dedicated [setparent()](https://github.com/DoReCo/multitool/wiki/setparent()) method for both segments and tiers.
 
 Note also that both tier and transcription classes have a 'cleanp()' method to set all 'ppoint' properties to 'None', as well as all 'cpoints' properties to '[]'. This way, any forgotten pointer (of objects still in the transcription) can be dealt with, after which the 'setstructure()' method can reset those pointers according to ids or parent/pindex and ensure the systems' coherence.
 
