@@ -156,7 +156,7 @@ for seg in tier_2:             # setting 'ref' according to the obtained pointer
 ```
 Note that in the above illustration, a subsequent operation sets 'ref' properties for all segments: this should only be done if users are absolutely certain that the pointers are right. Pointers should be set according to 'ref', never the opposite. In this case however we assume time codes were right and therefore resorted to this to keep the system coherent.
 
-5. Remarks <a name="rem"></a>
+# 5. Remarks <a name="rem"></a>
 Problems remain to ensure the safe manipulation of a transcription's structure. Users should be aware that:
 * When copying a tier, the copy will retain 'parent', 'pindex' and 'children' properties intact, but 'ppoint' and 'cpoints' will be cleaned. 
 * When removing a tier, the pointers will keep pointing to it (and its segments). The 'removetier()' method at the transcription level has yet to be revised to deal with that.
