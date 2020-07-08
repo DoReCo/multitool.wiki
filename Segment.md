@@ -12,6 +12,7 @@ The class has no len() method. The class is non-iterable. A custom copy() method
 * [1.5. metadata](#pmeta)
 
 [2. Methods](#methods)
+* [setparent()](https://github.com/DoReCo/multitool/wiki/setparent())
 * [gettree()](https://github.com/DoReCo/multitool/wiki/gettree())
 * [getfulltre()](https://github.com/DoReCo/multitool/wiki/gettree()#full)
 
@@ -97,6 +98,7 @@ As for metadata, it is user-defined and as such unpredictable. In our case, we n
 The Segment class only has a few methods:
 * \_\_init\_\_() : initializes an empty Segment object
 * copy() : returns a separate copy of the object
+* [setparent()](https://github.com/DoReCo/multitool/wiki/setparent())
 * getindexes() : retrieves the segment and tier's indexes
 * [gettree()](https://github.com/DoReCo/multitool/wiki/gettree()) : gets all parent and children segments for that segment
 * [getfulltre()](https://github.com/DoReCo/multitool/wiki/gettree()#full)
