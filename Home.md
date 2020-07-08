@@ -4,7 +4,7 @@ It is a Python package in the domain of oral corpus linguistics for file convers
 
 # 1. Documentation
 The documentation is a work-in-progress. It seeks to describe:
-* The package structure
+* The [package structure](https://github.com/DoReCo/multitool/wiki/Package-structure)
 * Its functions and classes
 
 The main class to know about is:
