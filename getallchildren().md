@@ -1,4 +1,4 @@
-This method can be found in the [Tier](https://github.com/DoReCo/multitool/wiki/Tier) class. Its purpose is to return all child tiers recursively.
+<a name="up"></a>This method can be found in the [Tier](https://github.com/DoReCo/multitool/wiki/Tier) class. Its purpose is to return all child tiers recursively.
 
 By 'parent' and 'children' we mean a structure relying on [tier indexes](https://github.com/DoReCo/multitool/wiki/Segment#pids), where a tier's parent is the tier it depends on / is subordinated to; and the tier's child(ren) is/are the tier(s) that depend on it / are subordinated to. 
 
